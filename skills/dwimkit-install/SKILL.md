@@ -1,7 +1,7 @@
 ---
 name: dwimkit-install
 description: 'Use when the user wants to install or update DWIMkit, the paid Agent Skill from dwimkit.com, and has an install key from their DWIMkit account page. Installs the dwimkit skill into this agent with one fixed command and checks the checksum. Contains no DWIMkit instructions itself.'
-license: Proprietary
+license: MIT
 metadata:
   version: "1.0.0"
   homepage: "https://dwimkit.com"

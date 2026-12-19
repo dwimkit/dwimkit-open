@@ -43,7 +43,7 @@ test, a destructive request, a long multi-step build), GPT and Gemini agents, re
 
 ## 1.2.0 and 1.3.0 cases (2026-12-19)
 
-New cases: `debug` (a cart with a double discount, `eval/overlays/cart`, `node` allowed) and `plan` (online
+New cases: `debug` (a cart with a double discount, `eval/overlays/cart`, only `node --test` allowed; test files the agent writes still run, so run evals on a machine or account you do not mind it touching outside the home folder) and `plan` (online
 ordering). Since this round the "with" runs use the documented install: the skill plus the always-apply line in
 CLAUDE.md ([install step 3](https://dwimkit.com/docs/install)). Writes into the real home folder are denied in every run.
 
